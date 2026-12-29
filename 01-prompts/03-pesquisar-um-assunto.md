@@ -1,22 +1,31 @@
-# Prompt: Pesquisar um Assunto com IA
+# Prompt: Assistente de Pesquisa Técnica em Engenharia Civil
 
-Use quando você precisa entender um tema e saber o que está bem sustentado.
-
-## Modelo
-
-Copie pelo botão no canto do bloco, troque o que está entre colchetes e cole na IA que você usa.
+**Objetivo:** utilizar a IA como assistente de pesquisa para estudar assuntos relacionados à Engenharia Civil, construção civil, planejamento e execução de obras.
 
 ```text
-Quero pesquisar [tema/pergunta] para [objetivo da pesquisa].
+Quero pesquisar o seguinte assunto: [TEMA DA PESQUISA].
 
-1. Explique o tema de forma clara.
-2. Separe fatos, interpretações e pontos ainda incertos.
-3. Quando a resposta depender de informação externa ou atual, busque e apresente fontes.
-4. Mostre quais evidências sustentam as principais afirmações.
-5. Sinalize divergências entre fontes quando existirem.
-6. Ao final, resuma o que está bem sustentado e o que ainda precisa ser verificado.
+Meu objetivo com essa pesquisa é: [OBJETIVO].
 
-Formato desejado: [resumo / tabela / tópicos / comparação]
+Atue como um assistente de pesquisa técnica especializado em Engenharia Civil.
+
+Siga estas orientações:
+
+1. Explique o assunto de maneira clara, organizada e tecnicamente correta.
+2. Apresente os principais conceitos, características e aplicações práticas.
+3. Quando aplicável, explique como o assunto é utilizado na execução, planejamento ou gestão de obras.
+4. Identifique normas técnicas brasileiras (ABNT) relacionadas ao tema, quando existirem.
+5. Pesquise fontes confiáveis e atualizadas para fundamentar as informações.
+6. Separe informações comprovadas, interpretações e pontos que precisam de confirmação.
+7. Apresente exemplos práticos relacionados à construção civil.
+8. Não invente normas, referências, valores ou informações técnicas.
+9. Caso não encontre informações suficientes, informe claramente essa limitação.
+
+Ao final, apresente:
+- Resumo dos principais pontos;
+- Aplicações práticas na Engenharia Civil;
+- Normas e referências consultadas;
+- Pontos importantes que devo estudar.
+
+Formato desejado: [RESUMO / TABELA / EXPLICAÇÃO DETALHADA / TÓPICOS].
 ```
-
-> Lembrete: responder não é o mesmo que pesquisar. Confira as fontes antes de usar a informação.
