@@ -60,9 +60,15 @@ _Qual tarefa da sua semana você escolheu e por que ela vale a pena?_
 
 _Conte quais modelos do kit você adaptou, o que ficou fixo e o que muda a cada uso._
 
-```text
-Cole aqui o seu primeiro atalho, já adaptado.
-```
+### Atalho 1 – Assistente de Pesquisa Técnica em Engenharia Civil
+
+- **Arquivo:** `01-prompts/03-pesquisar-um-assunto.md`
+- **Objetivo:** auxiliar na pesquisa e compreensão de assuntos relacionados à Engenharia Civil, construção civil, planejamento e execução de obras.
+- **Teste realizado:** pesquisa sobre as diferenças entre fundações rasas e profundas.
+- **Resultado:** pesquisa estruturada contendo conceitos, características, aplicações, vantagens, limitações, comparação entre os tipos de fundação e referências técnicas.
+- **Ajuste realizado:** conferência e correção da classificação normativa das fundações profundas, conforme os critérios da ABNT NBR 6122.
+
+**Conclusão:** o prompt foi testado e demonstrou utilidade para pesquisas técnicas relacionadas à Engenharia Civil. A conferência das informações e referências continua sendo responsabilidade do usuário.
 
 ```text
 Cole aqui o seu segundo atalho, já adaptado.
