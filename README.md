@@ -90,12 +90,26 @@ Os dois prompts foram personalizados e testados, permitindo avaliar a IA como fe
 
 ### O Plano da IA
 
-_Cole o print do plano e conte o que você ajustou antes de a IA começar._
+A tarefa foi delegada à IA com o objetivo de encontrar oportunidades de emprego compatíveis com minha formação em Engenharia Civil e minha experiência profissional.
+
+Antes de iniciar a pesquisa, defini os seguintes critérios: utilizar Descalvado/SP como cidade de referência, priorizar vagas em um raio de até 200 km e considerar oportunidades em todas as áreas relacionadas à Engenharia Civil e à construção civil.
+
+Também estabeleci preferência por oportunidades CLT, considerando vagas de auxiliar, assistente e nível júnior, além de oportunidades que permitam desenvolvimento profissional.
+
+Ajustei o planejamento para incluir áreas como obras, planejamento, orçamento, custos, compras, suprimentos, qualidade e atividades administrativas relacionadas à construção civil.
 
 ### O Resultado
 
-_Cole o print do resultado e conte como você conferiu antes de usar._
+A IA realizou pesquisas em plataformas de emprego e identificou oportunidades em cidades como São Carlos, Campinas, Ribeirão Preto, Penápolis e São José do Rio Preto.
+
+Entre os resultados, foram encontradas vagas de Assistente de Engenharia Civil, Assistente Administrativo de Obra e Assistente de Planejamento e Orçamento.
+
+Conferi os resultados comparando as atividades e os requisitos das vagas com minha formação, experiência profissional e conhecimentos técnicos. Também considerei localização, salário e benefícios quando essas informações estavam disponíveis.
+
+Identifiquei que algumas oportunidades exigiam experiência adicional ou possuíam requisitos específicos, por isso não considerei todas igualmente compatíveis. A pesquisa serviu como apoio para selecionar as vagas que merecem uma análise mais detalhada antes da candidatura.
 
 ### Como Foi para Você
 
-_Conte em poucas linhas o que mudou no seu dia a dia._
+A utilização da IA tornou minha busca por oportunidades de emprego mais organizada e direcionada. Em vez de pesquisar vagas individualmente, consegui reunir oportunidades de diferentes áreas relacionadas à Engenharia Civil e comparar seus requisitos com meu perfil profissional.
+
+Também percebi a importância de fornecer informações claras e estabelecer critérios específicos para obter resultados mais relevantes. Aprendi que a IA pode facilitar a pesquisa e a organização das informações, mas é necessário conferir os anúncios, verificar se as vagas continuam abertas e avaliar os requisitos antes de me candidatar.
