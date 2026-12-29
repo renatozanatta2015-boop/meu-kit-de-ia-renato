@@ -48,17 +48,19 @@ Você não precisa instalar nada nem saber programar. Tudo acontece no navegador
 
 ## Minha Entrega
 
-Na sua cópia, abra este README, clique no lápis (**Edit this file**) e role até aqui. Troque cada frase em itálico pelo que você fez e cole o texto dentro dos blocos já prontos. Para pôr um print, é só colar a imagem com Ctrl+V. No fim, clique em **Commit changes**.
-
-Nada de e-mail, nome de cliente, dado da empresa, senha ou informação pessoal nos textos e nos prints.
-
 ### Minha Tarefa Real
 
-_Qual tarefa da sua semana você escolheu e por que ela vale a pena?_
+Escolhi realizar uma pesquisa técnica sobre as diferenças entre fundações rasas e profundas, com foco em suas características, aplicações, vantagens e limitações em obras residenciais.
+
+Essa tarefa foi escolhida para aprofundar meus conhecimentos em Engenharia Civil e compreender melhor os critérios utilizados na escolha dos sistemas de fundação. A atividade também permitiu testar a IA como ferramenta de apoio aos estudos e à pesquisa técnica, verificando as informações apresentadas e as referências normativas.
 
 ### Meus Atalhos
 
-_Conte quais modelos do kit você adaptou, o que ficou fixo e o que muda a cada uso._
+Adaptei o modelo de pesquisa de assuntos do kit, criando o atalho **Assistente de Pesquisa Técnica em Engenharia Civil**, disponível no arquivo `01-prompts/03-pesquisar-um-assunto.md`.
+
+O prompt possui instruções fixas para orientar a IA na realização de pesquisas técnicas, apresentação de conceitos, identificação de normas da ABNT, utilização de fontes confiáveis e separação entre informações comprovadas e interpretações.
+
+A cada utilização, altero o tema da pesquisa, o objetivo e o formato desejado, conforme a necessidade. O primeiro teste foi realizado com o tema "Diferenças entre fundações rasas e profundas", gerando uma pesquisa estruturada com conceitos, aplicações práticas e referências técnicas.
 
 ### Atalho 1 – Assistente de Pesquisa Técnica em Engenharia Civil
 
