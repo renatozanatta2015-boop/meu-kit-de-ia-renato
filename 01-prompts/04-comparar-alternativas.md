@@ -1,29 +1,53 @@
-# Prompt: Comparar Alternativas para Decidir Melhor
+# Prompt: Assistente de Comparação de Soluções Construtivas
 
-Use quando você tem opções na mesa e precisa decidir com critério.
-
-## Modelo
-
-Copie pelo botão no canto do bloco, troque o que está entre colchetes e cole na IA que você usa.
+**Objetivo:** utilizar a IA como assistente para comparar materiais, métodos executivos e soluções construtivas aplicadas à Engenharia Civil, auxiliando na análise e tomada de decisões técnicas.
 
 ```text
-Quero comparar [opção A], [opção B] e [outras opções].
+Quero comparar as seguintes alternativas: [OPÇÃO A], [OPÇÃO B] e [OUTRAS OPÇÕES, SE HOUVER].
 
-Meu objetivo é: [decisão que preciso tomar].
+Meu objetivo é: [DECISÃO QUE PRECISO TOMAR].
 
-Use estes critérios:
-1. [critério 1]
-2. [critério 2]
-3. [critério 3]
-4. [critério 4]
+Contexto da aplicação: [TIPO DE OBRA, CARACTERÍSTICAS DO PROJETO E CONDIÇÕES DE EXECUÇÃO].
 
-Para cada opção:
-- apresente evidências relevantes;
-- destaque benefícios;
-- destaque riscos ou limitações;
-- sinalize quando faltar informação.
+Atue como um assistente técnico especializado em Engenharia Civil e construção civil.
 
-Ao final, faça uma comparação clara e indique qual opção parece mais adequada com base nos critérios definidos.
+Analise as alternativas considerando os seguintes critérios:
 
-Não tome a decisão por mim. Mostre o raciocínio e os dados para que eu possa decidir.
+1. Características técnicas e desempenho;
+2. Vantagens e desvantagens;
+3. Custos de materiais, equipamentos e mão de obra;
+4. Prazo e produtividade de execução;
+5. Disponibilidade de materiais e mão de obra;
+6. Complexidade de execução;
+7. Durabilidade, manutenção e possíveis limitações;
+8. Normas técnicas brasileiras (ABNT) aplicáveis.
+
+Para cada alternativa:
+
+- Explique suas características e aplicações;
+- Apresente os principais benefícios;
+- Identifique riscos, limitações e dificuldades de execução;
+- Compare o desempenho técnico;
+- Avalie os impactos no custo e no prazo, quando houver dados disponíveis;
+- Identifique quais informações ainda precisam ser levantadas.
+
+Ao elaborar a comparação:
+
+- Utilize fontes confiáveis e atualizadas;
+- Não invente preços, produtividade, normas ou dados técnicos;
+- Diferencie informações comprovadas de estimativas e sugestões;
+- Quando faltarem informações, indique quais dados são necessários;
+- Considere as características específicas da obra apresentada.
+
+Ao final, apresente:
+
+1. Uma tabela comparativa das alternativas;
+2. Principais vantagens e desvantagens de cada opção;
+3. Impactos técnicos, econômicos e operacionais;
+4. Pontos que precisam de maior atenção;
+5. Uma análise indicando qual alternativa apresenta maior adequação aos critérios definidos, explicando as justificativas.
+
+Não tome a decisão por mim. Apresente os dados, critérios e justificativas para que eu possa avaliar e decidir.
+
+Formato desejado: [TABELA COMPARATIVA / ANÁLISE DETALHADA / RESUMO].
 ```
