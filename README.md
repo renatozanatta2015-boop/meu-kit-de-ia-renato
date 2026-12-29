@@ -113,3 +113,7 @@ Identifiquei que algumas oportunidades exigiam experiência adicional ou possuí
 A utilização da IA tornou minha busca por oportunidades de emprego mais organizada e direcionada. Em vez de pesquisar vagas individualmente, consegui reunir oportunidades de diferentes áreas relacionadas à Engenharia Civil e comparar seus requisitos com meu perfil profissional.
 
 Também percebi a importância de fornecer informações claras e estabelecer critérios específicos para obter resultados mais relevantes. Aprendi que a IA pode facilitar a pesquisa e a organização das informações, mas é necessário conferir os anúncios, verificar se as vagas continuam abertas e avaliar os requisitos antes de me candidatar.
+
+### Evidências do Projeto
+
+https://github.com/renatozanatta2015-boop/meu-kit-de-ia-renato/blob/main/evidencias-meu-kit-de-ia.pdf
