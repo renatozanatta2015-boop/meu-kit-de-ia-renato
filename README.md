@@ -74,9 +74,19 @@ Os dois prompts foram personalizados e testados, permitindo avaliar a IA como fe
 
 ### Minha Delegação
 
-```text
-Cole aqui o pedido que você entregou à IA, com objetivo, contexto, recursos, limites e sucesso.
-```
+### Tarefa delegada: Pesquisa de vagas de emprego compatíveis com meu perfil
+
+**Objetivo:** utilizar a IA para pesquisar, identificar e avaliar oportunidades de emprego relacionadas à Engenharia Civil e à construção civil, considerando minha formação, experiência profissional e conhecimentos técnicos.
+
+**Planejamento:** defini como referência minha formação em Engenharia Civil, experiência como estagiário e assistente administrativo em construtora, conhecimentos em Excel, AutoCAD, Power BI e MS Project. Estabeleci Descalvado/SP como cidade de referência, com prioridade para oportunidades em um raio de até 200 km, sem descartar vagas mais distantes que permitam mudança.
+
+**Execução:** solicitei à IA que pesquisasse vagas em diferentes plataformas, considerando funções de engenharia, obras, planejamento, orçamento, custos, compras, suprimentos, qualidade e atividades administrativas relacionadas à construção civil.
+
+**Resultado:** foram identificadas oportunidades em São Carlos, Campinas, Ribeirão Preto, Penápolis e São José do Rio Preto. Entre os resultados, destacaram-se vagas de Assistente Administrativo de Obra, Assistente de Engenharia Civil e Assistente de Planejamento e Orçamento.
+
+**Conferência:** analisei os requisitos, atividades, salários e benefícios divulgados, comparando-os com meu perfil profissional. Também foram identificadas vagas com requisitos incompatíveis ou anúncios expirados, evitando considerá-las como oportunidades confirmadas.
+
+**Conclusão:** a IA auxiliou na organização da busca, identificação de oportunidades e avaliação inicial de compatibilidade, reduzindo o trabalho de pesquisa manual. A decisão sobre candidatura permaneceu sob minha responsabilidade.
 
 ### O Plano da IA
 
