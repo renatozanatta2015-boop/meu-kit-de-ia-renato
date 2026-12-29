@@ -56,25 +56,21 @@ Essa tarefa foi escolhida para aprofundar meus conhecimentos em Engenharia Civil
 
 ### Meus Atalhos
 
-Adaptei o modelo de pesquisa de assuntos do kit, criando o atalho **Assistente de Pesquisa Técnica em Engenharia Civil**, disponível no arquivo `01-prompts/03-pesquisar-um-assunto.md`.
+Adaptei dois modelos de prompts do kit, personalizando-os para atividades relacionadas à Engenharia Civil.
 
-O prompt possui instruções fixas para orientar a IA na realização de pesquisas técnicas, apresentação de conceitos, identificação de normas da ABNT, utilização de fontes confiáveis e separação entre informações comprovadas e interpretações.
+**1. Assistente de Pesquisa Técnica em Engenharia Civil**
 
-A cada utilização, altero o tema da pesquisa, o objetivo e o formato desejado, conforme a necessidade. O primeiro teste foi realizado com o tema "Diferenças entre fundações rasas e profundas", gerando uma pesquisa estruturada com conceitos, aplicações práticas e referências técnicas.
+Disponível em `01-prompts/03-pesquisar-um-assunto.md`.
 
-### Atalho 1 – Assistente de Pesquisa Técnica em Engenharia Civil
+Esse atalho orienta a IA na realização de pesquisas técnicas, apresentação de conceitos, identificação de normas da ABNT e consulta a fontes confiáveis. O primeiro teste foi realizado sobre as diferenças entre fundações rasas e profundas.
 
-- **Arquivo:** `01-prompts/03-pesquisar-um-assunto.md`
-- **Objetivo:** auxiliar na pesquisa e compreensão de assuntos relacionados à Engenharia Civil, construção civil, planejamento e execução de obras.
-- **Teste realizado:** pesquisa sobre as diferenças entre fundações rasas e profundas.
-- **Resultado:** pesquisa estruturada contendo conceitos, características, aplicações, vantagens, limitações, comparação entre os tipos de fundação e referências técnicas.
-- **Ajuste realizado:** conferência e correção da classificação normativa das fundações profundas, conforme os critérios da ABNT NBR 6122.
+**2. Assistente de Comparação de Soluções Construtivas**
 
-**Conclusão:** o prompt foi testado e demonstrou utilidade para pesquisas técnicas relacionadas à Engenharia Civil. A conferência das informações e referências continua sendo responsabilidade do usuário.
+Disponível em `01-prompts/04-comparar-alternativas.md`.
 
-```text
-Cole aqui o seu segundo atalho, já adaptado.
-```
+Esse atalho orienta a IA na comparação de materiais, métodos executivos e soluções construtivas, considerando critérios técnicos, econômicos e operacionais. O teste foi realizado comparando sapatas isoladas e estacas escavadas para uma residência hipotética de dois pavimentos e aproximadamente 180 m².
+
+Os dois prompts foram personalizados e testados, permitindo avaliar a IA como ferramenta de apoio à pesquisa e à análise de alternativas na Engenharia Civil.
 
 ### Minha Delegação
 
